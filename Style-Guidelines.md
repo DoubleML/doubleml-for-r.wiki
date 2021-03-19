@@ -16,7 +16,7 @@ remotes::install_github("pat-s/styler@mlr-style")
 
 ## General Guidelines
 
-1. Imported packages
+### 1. Imported packages
 
 Generally, do not use `::` to refer to imported packages. Only use `::` for suggested packages or if function names are not unique. 
 
