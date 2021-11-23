@@ -12,7 +12,16 @@ So far there's not yet a `styler` customized to `DoubleML`. Currently, we stick 
 remotes::install_github("pat-s/styler@mlr-style")
 ```
 
-* Once you are done with your changes, run the call `styler::style_pkg(style = styler::mlr_style)` (applied to entire package) or `styler::style_file(<file>, style = styler::mlr_style)` (applied to a specific file). 
+* Once you are done with your changes, run the call 
+
+```
+styler::style_pkg(style = styler::mlr_style)
+```
+(applied to entire package) or
+
+```styler::style_file(<file>, style = styler::mlr_style)
+```
+(applied to a specific file). 
 
 * Check your code with the [`lintr`](https://github.com/jimhester/lintr) package using the call `lintr::lint(<file>)` or `lintr::lint_package()`. 
 
