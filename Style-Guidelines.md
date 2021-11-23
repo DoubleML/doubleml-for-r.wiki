@@ -19,7 +19,8 @@ styler::style_pkg(style = styler::mlr_style)
 ```
 (applied to entire package) or
 
-```styler::style_file(<file>, style = styler::mlr_style)
+```
+styler::style_file(<file>, style = styler::mlr_style)
 ```
 (applied to a specific file). 
 
